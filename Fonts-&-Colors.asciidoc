@@ -12,6 +12,15 @@ https://fonts.google.com/specimen/Roboto
 
 <link href='https://fonts.googleapis.com/css?family=Roboto' rel='stylesheet'>
 
+Corbel
+@import url(//db.onlinewebfonts.com/c/29dc27977e417a98e56556776f41607c?family=Corbel);
+
+
+
+Montserrat
+@import url('https://fonts.googleapis.com/css?family=Montserrat&display=swap');
+
+
 
 
 
