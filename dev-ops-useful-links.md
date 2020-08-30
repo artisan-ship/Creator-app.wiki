@@ -9,4 +9,4 @@ https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-ubunt
 
 install nginx on ubuntu
 
-https://mediatemple.net/community/products/developer/204405534/install-nginx-on-ubuntu
+https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-18-04
